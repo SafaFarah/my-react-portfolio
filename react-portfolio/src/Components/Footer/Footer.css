@@ -1,0 +1,158 @@
+.footer {
+  margin: 100px 10% 40px;
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  border-top: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- Top ---------- */
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 60px;
+}
+
+.footer-top img {
+width: clamp(75px, 8vw, 100px);
+
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  
+
+}
+
+.footer-brand p {
+  color: #bdbdbd;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: left;
+max-width: 900px;
+}
+
+
+.footer-social {
+  display: flex;
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.footer-social a {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #201d1f;
+  color: white;
+  transition:
+    transform .3s ease,
+    border-color .3s ease,
+    color .3s ease,
+    box-shadow .3s ease;
+}
+
+.footer-social a svg {
+  font-size: 22px;
+}
+
+.footer-social a:hover {
+  transform: translateY(-4px);
+  color: #8d6b79;
+  border-color: #8d6b79;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, .25);
+}
+
+
+/* ---------- Bottom ---------- */
+
+.footer-bottom {
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  margin-bottom: 50px;
+}
+
+.footer-bottom-left {
+  color: #9f9f9f;
+  font-size: 16px;
+}
+
+.footer-bottom-right {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+.footer-bottom-right a {
+  position: relative;
+  color: #d0d0d0;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color .3s ease;
+}
+
+.footer-bottom-right a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #8d6b79;
+  transition: width .3s ease;
+}
+
+.footer-bottom-right a:hover {
+  color: white;
+}
+
+.footer-bottom-right a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 750px) {
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-brand {
+        align-items: center;
+        gap: 22px;
+    }
+
+    .footer-brand p {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-bottom-right {
+        justify-content: center;
+        gap: 18px;
+    }
+}
